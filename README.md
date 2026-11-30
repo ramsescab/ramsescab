@@ -6,6 +6,6 @@ i was born in the paradise-like canary islands and moved to a small town in denm
 
 heavy rotation → [星野源 / 好き](https://www.youtube.com/watch?v=qf4kjBYR3O0)
 
-hobby projects → [NaniKani](https://github.com/ramsescab/nanikani) `beta` / [kazeyo](https://kazeyo.ramses.work) `wip` / [yuttari](https://yuttari.ramses.work) `beta`
+hobby projects → [NaniKani](https://github.com/ramsescab/nanikani) `beta` / [kazeyo](https://kazeyo.ramses.work) `wip` / [yuttari](https://yuttari.ramses.work) `beta` / [interface studies](https://interfaces.ramses.work)
 
-playing → [ELDEN RING](https://www.eldenring.jp/)
+playing → [Dragons Dogma II](https://www.dragonsdogma.com/2/ja-jp/)
