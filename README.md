@@ -1,4 +1,4 @@
-# hola! ૮ ˶ᵔ ᵕ ᵔ˶ ა
+# こんにちは! ૮ ˶ᵔ ᵕ ᵔ˶ ა
 
 i was born in the paradise-like canary islands and moved to a small town in denmark in 2016. currently designing at GitHub. i explore the human dynamics behind design, focusing on collaboration, processes, and tools that bring it all together. i love to unwind by playing video games, taking photographs, or just geeking out.
 
